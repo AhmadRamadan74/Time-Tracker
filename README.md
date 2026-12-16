@@ -22,6 +22,19 @@ Both are in the [Google Drive folder](https://drive.google.com/drive/folders/1dC
 
 The password for the live dashboard is sent with the submission. In your own setup it is the `SEED_PASSWORD` from `backend/.env`.
 
+## Try the mobile app
+
+The app can use the deployed API, so it needs no backend or Supabase setup. With Node.js 22+ and the Expo Go app on a phone in the same Wi-Fi as the computer:
+
+```bash
+cd mobile
+npm install
+echo "EXPO_PUBLIC_API_URL=https://time-tracker-lyart-one.vercel.app" > .env
+npx expo start
+```
+
+Scan the QR code with Expo Go and log in with the employee account. Every clock-in also shows up on the [live dashboard](https://ahmadramadan74.github.io/Time-Tracker/).
+
 ## Projects
 
 | Folder | What it is | Stack |
@@ -60,7 +73,7 @@ Needs Node.js 22+ and a free Supabase project.
 
 1. **Backend first:** follow the [backend setup](backend/README.md#setup). It creates the database and the demo data: 5 employees with 2 weeks of shifts and entries, including overtime and late arrivals.
 2. **Dashboard:** follow the [dashboard setup](dashboard/README.md#setup), then open http://localhost:5173.
-3. **Mobile app:** follow the [mobile setup](mobile/README.md#setup), then scan the QR code with Expo Go.
+3. **Mobile app:** follow the [mobile setup](mobile/README.md#setup-with-a-local-api), then scan the QR code with Expo Go.
 
 Each project has an `.env.example` that lists its settings.
 

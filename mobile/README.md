@@ -2,9 +2,22 @@
 
 Expo (SDK 58) + React Native + TypeScript app for employees: clock in and out, take breaks, see shifts and past hours.
 
-## Setup
+## Quick start with the deployed API
 
-Needs Node.js 22+ and the [API](../backend) running on the same computer.
+Needs only Node.js 22+ and Expo Go on a phone in the same Wi-Fi as the computer. From the repository root:
+
+```bash
+cd mobile
+npm install
+echo "EXPO_PUBLIC_API_URL=https://time-tracker-lyart-one.vercel.app" > .env
+npx expo start
+```
+
+Scan the QR code and log in with `employee@timetracker.demo`. The password is sent with the submission. Use a phone here: the deployed API does not accept the browser preview.
+
+## Setup with a local API
+
+Needs Node.js 22+ and the [API](../backend) running on the same computer. Remove `mobile/.env` if you made it for the quick start.
 
 1. `npm install`
 2. Start the API in another terminal: `cd ../backend && npm run dev`
