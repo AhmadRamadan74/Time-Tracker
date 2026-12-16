@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import { after, before, test } from 'node:test'
 import type { InjectOptions } from 'fastify'
-import { buildApp } from '../src/app.js'
+import { buildApp } from '../src/build-app.js'
 import { localDate } from '../src/config.js'
 import { toCsv } from '../src/csv.js'
 import { adminClient, createUserClient } from '../src/supabase.js'

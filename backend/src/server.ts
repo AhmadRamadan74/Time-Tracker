@@ -1,4 +1,6 @@
-import { buildApp } from './app.js'
+// Vercel only accepts an entry file that imports fastify itself.
+import 'fastify'
+import { buildApp } from './build-app.js'
 import { config } from './config.js'
 
 const app = await buildApp({ logger: true })

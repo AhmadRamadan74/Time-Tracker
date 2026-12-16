@@ -37,7 +37,8 @@ The password is the `SEED_PASSWORD` the database was seeded with.
 
 ```
 src/
-  app.ts            Fastify setup: validation, CORS, rate limit, routes
+  server.ts         Entry point
+  build-app.ts      Fastify setup: validation, CORS, rate limit, routes
   auth.ts           JWT check and role guard
   errors.ts         One error format, database errors mapped to HTTP
   supabase.ts       Admin, sign-in and per-user clients
