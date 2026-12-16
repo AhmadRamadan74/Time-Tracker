@@ -1,0 +1,6 @@
+import { buildApp } from './app.js'
+import { config } from './config.js'
+
+const app = await buildApp({ logger: true })
+// 0.0.0.0 so a phone on the same Wi-Fi can reach it.
+await app.listen({ port: config.PORT, host: '0.0.0.0' })

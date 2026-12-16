@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+  --canvas: #f2f6f4;
+  --surface: #ffffff;
+  --line: #dce5e0;
+  --ink: #13211b;
+  --muted: #566860;
+  --primary: #0f5c45;
+  --on-primary: #ffffff;
+  --primary-soft: #ddeee6;
+  --warning: #8f5207;
+  --warning-soft: #fcebd2;
+  --danger: #a93226;
+  --danger-soft: #fbe4e0;
+  --info: #2a5490;
+  --info-soft: #e1ebf8;
+  /* Chart colours: checked for colour blindness and contrast on --surface */
+  --chart-regular: #14805f;
+  --chart-overtime: #d97706;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #0c1411;
+    --surface: #15201b;
+    --line: #26352e;
+    --ink: #e9f1ed;
+    --muted: #97a9a1;
+    --primary: #4cc197;
+    --on-primary: #05231a;
+    --primary-soft: #17382c;
+    --warning: #f0b05f;
+    --warning-soft: #3a2a12;
+    --danger: #f2897c;
+    --danger-soft: #3d1d19;
+    --info: #8db6ee;
+    --info-soft: #1a2b43;
+    --chart-regular: #2e9e79;
+    --chart-overtime: #c97a22;
+  }
+}
+
+@theme inline {
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-chart-regular: var(--chart-regular);
+  --color-chart-overtime: var(--chart-overtime);
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink text-[15px] antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    @apply outline-primary outline-2 outline-offset-2;
+  }
+}
