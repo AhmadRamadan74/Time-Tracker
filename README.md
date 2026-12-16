@@ -2,9 +2,9 @@
 
 A mobile time clock, a REST API and an admin dashboard, working as one system. Employees clock in, take breaks and see their hours on the phone. Managers plan shifts, review time entries and export reports on the web.
 
-**[Dashboard on GitHub Pages](https://ahmadramadan74.github.io/Time-Tracker/)** · **[Watch the videos](https://drive.google.com/drive/folders/1dCBFTNvetOD-0bpNAyvsSo9wV6Elmz9k)**
+**[Live dashboard](https://ahmadramadan74.github.io/Time-Tracker/)** · **[Watch the videos](https://drive.google.com/drive/folders/1dCBFTNvetOD-0bpNAyvsSo9wV6Elmz9k)**
 
-The GitHub Pages link shows the dashboard's interface only: logging in needs the API, which runs locally. The videos show the full system working, and [Run it locally](#run-it-locally) explains how to start it.
+The live dashboard uses the deployed API and the demo data. Log in with the admin account below.
 
 ## Videos
 
@@ -20,7 +20,7 @@ Both are in the [Google Drive folder](https://drive.google.com/drive/folders/1dC
 | Admin | `admin@timetracker.demo` | Dashboard |
 | Employee | `employee@timetracker.demo` | Mobile app |
 
-The password is the `SEED_PASSWORD` you set in `backend/.env` before running the seed.
+The password for the live dashboard is sent with the submission. In your own setup it is the `SEED_PASSWORD` from `backend/.env`.
 
 ## Projects
 
@@ -75,4 +75,4 @@ More in each project's README.
 ## Deployment
 
 - **Dashboard:** GitHub Pages. [`pages.yml`](.github/workflows/pages.yml) builds and publishes it on every push to `main`.
-- **API:** runs locally. Its secrets stay in `backend/.env` and are never in this repository.
+- **API:** Vercel, with `backend` as the root folder and [`vercel.json`](backend/vercel.json) for its settings. Its secrets are set on Vercel and are never in this repository.
